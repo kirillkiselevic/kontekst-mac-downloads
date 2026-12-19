@@ -1,5 +1,7 @@
 # Контекст для Mac
 
-[Скачать для Mac с Apple Silicon](https://github.com/kirillkiselevic/kontekst-mac-downloads/releases/latest/download/Kontekst-Mac.zip).
+[Скачать установочный образ для Mac с Apple Silicon](https://github.com/kirillkiselevic/kontekst-mac-downloads/releases/latest/download/Kontekst-Mac.dmg).
+
+Откройте DMG, перетащите Контекст в Программы и запустите приложение. При первом запуске нажмите «Установить компоненты». Терминал не нужен.
 
 Публичная витрина бинарных сборок. Исходный репозиторий и данные пользователей здесь не хранятся.
